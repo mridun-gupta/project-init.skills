@@ -2,7 +2,9 @@
 
 Substitute: `{{PURPOSE}}` (one line), `{{DOC_REF}}` (e.g. `docs/technical/api.md#auth`), `{{AUTHOR}}`, `{{ISO_DATE}}`.
 
-Header goes **after** shebang/`<?php`/encoding-pragma lines, **before** everything else.
+Header goes **after** any line that must stay first (shebang, `<?php`, `<?xml ...?>`, `<!DOCTYPE>`, CSS `@charset`, encoding pragmas) and **before** everything else.
+
+Never add a header if the file already has one; update it in place.
 
 ## Block comment `/** */` — JS, TS, JSX, TSX, Java, C, C++, C#, Go, Rust, Swift, Kotlin, Scala, PHP, CSS, SCSS, Groovy, Objective-C, Dart
 
@@ -100,7 +102,11 @@ REM Last-Updated: {{ISO_DATE}}
 ' Last-Updated: {{ISO_DATE}}
 ```
 
-## Markdown & YAML frontmatter variant — *.md, *.markdown, *.yaml, *.yml
+## Markdown frontmatter variant — *.md, *.markdown only
+
+If the file already starts with a `---` block, add the missing keys to that block; never add a second one.
+
+**Never** put a `---` block on a `.yaml` / `.yml` file: it becomes a second YAML document and breaks workflows, Compose files and most loaders. Use the `#` comment form for YAML.
 
 ```yaml
 ---

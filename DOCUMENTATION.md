@@ -41,7 +41,7 @@ my-project/
 ├── TRD.md            # technical design; sections link to living docs
 ├── EXECUTED.md       # append-only action/decision log w/ ISO timestamps + actor
 ├── AGENTS.md         # standing conventions for all contributors & agents
-├── CLAUDE.md / GEMINI.md   # one-line pointers to AGENTS.md
+├── CLAUDE.md / GEMINI.md   # one-line @AGENTS.md imports
 ├── README.md  .gitignore  LICENSE (MIT)
 └── docs/
     ├── README.md     # knowledge-base index

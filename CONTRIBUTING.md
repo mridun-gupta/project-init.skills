@@ -5,7 +5,7 @@
 - `skills/project-init/` — the skill. `SKILL.md` is the prompt; `templates/` are copied into generated projects; `references/` is the on-demand spec.
 - `.claude-plugin/`, `gemini-extension.json` — ecosystem manifests.
 - `scripts/` — installers.
-- `INSTALL.md`, `PUBLISHING.md` — install matrix + submission checklist.
+- `INSTALL.md` — install matrix.
 
 ## Rules
 

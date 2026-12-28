@@ -3,7 +3,7 @@
 > A universal Agent Skill — one `SKILL.md` package that works across IDEs, AI coding apps, and model backends.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](CHANGELOG.md)
 [![Agent Skills](https://img.shields.io/badge/spec-Agent%20Skills-green)](https://agentskills.io)
 
 When a new project is created, the agent will:
@@ -54,7 +54,7 @@ Slash command in Devin / Claude Code / Cursor / Copilot / Antigravity · `$proje
 my-project/
 ├── PRD.md  TRD.md  EXECUTED.md        # documents of record
 ├── AGENTS.md                          # standing conventions (read by Codex, Devin, Cursor, Copilot…)
-├── CLAUDE.md  GEMINI.md               # one-line pointers → AGENTS.md
+├── CLAUDE.md  GEMINI.md               # one-line `@AGENTS.md` imports
 ├── README.md  .gitignore  LICENSE
 └── docs/
     ├── README.md                      # KB index
@@ -84,7 +84,6 @@ Claude Code · Codex CLI / ChatGPT desktop · Cursor · VS Code Copilot / Copilo
 | `gemini-extension.json` | Gemini CLI extension manifest |
 | `scripts/` | `install.ps1` / `install.sh` — copy to every known tool dir |
 | `INSTALL.md` | Full per-tool install matrix + no-skill fallbacks |
-| `PUBLISHING.md` | Directory/marketplace submission checklist |
 
 ## Contributing & releasing
 

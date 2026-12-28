@@ -35,8 +35,8 @@ Last-Updated: <ISO-8601 with offset>
 - `Docs:` — relative path into `docs/` (usually `docs/technical/<topic>.md#<section>`). The referenced file/anchor **must exist or be created** — a dangling link is a defect. If no specific page exists yet, point at `docs/README.md`.
 - `Author:` — `git config user.name` → OS username → asked. Preserve the original author when headers are added to existing files (use git blame/first-commit evidence if available); a retrofit adds `Contributors:` instead of replacing `Author:`.
 - `Last-Updated:` — ISO 8601 local time **with timezone offset** (`2026-11-14T10:35:00+05:30`). Regenerate it at write time — never copy a stale timestamp.
-- Header placement: after any shebang (`#!`) or `<?php` open tag / `// @ts-` pragma lines that must stay first; before all other code.
-- Markdown and YAML carry the same fields as YAML frontmatter (see `headers.md`).
+- Header placement: after any line that must stay first (`#!`, `<?php`, `<?xml ...?>`, `<!DOCTYPE>`, CSS `@charset`, `// @ts-` pragmas); before all other code.
+- Markdown carries the same fields as YAML frontmatter; `.yaml` / `.yml` files use `#` comments, never a `---` block (see `headers.md`).
 
 ### No-header files
 
