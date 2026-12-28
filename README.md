@@ -90,3 +90,6 @@ Claude Code · Codex CLI / ChatGPT desktop · Cursor · VS Code Copilot / Copilo
 See [CONTRIBUTING.md](CONTRIBUTING.md). Releases are git tags (`v1.0.0`); version lives in `CHANGELOG.md`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and `gemini-extension.json` — keep them in sync.
 
 [MIT](LICENSE) © mridun-gupta
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

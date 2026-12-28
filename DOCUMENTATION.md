@@ -95,3 +95,6 @@ Any agent loading `SKILL.md` per the Agent Skills standard: Claude Code, Codex C
 **Can I run it later?** Yes — start with `lite`, then `/project-init upgrade` any time.
 **Does it commit?** Only if you opt in during the setup questions.
 **Repo renamed?** Update `github.com/mridun-gupta/project-init.skills` in README/INSTALL/manifests.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

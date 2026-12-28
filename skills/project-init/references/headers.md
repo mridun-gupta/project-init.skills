@@ -121,3 +121,6 @@ kb: docs/README.md
 ## Files that get NO header
 
 `*.json` (strict), `*.lock`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml` (comments tolerated but regenerated — skip), `poetry.lock`, `Cargo.lock`, `composer.lock`, `Gemfile.lock`, `go.sum`, `*.min.*`, `*.map`, binaries, images, fonts, vendored/`third_party/` code, files marked `DO NOT EDIT` / `Code generated`. Document these in the folder's `README.md` contents table instead.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

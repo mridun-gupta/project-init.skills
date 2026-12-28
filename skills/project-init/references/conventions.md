@@ -102,3 +102,6 @@ Any change to code must, in the same commit/change-set:
 - Header exists but stale format → update format, preserve original `Author:`.
 - `AGENTS.md` exists → append the conventions section under a `## project-init conventions` heading if absent.
 - Doc exists with content → keep; add missing sections only.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

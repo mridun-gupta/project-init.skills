@@ -111,3 +111,6 @@ Idempotent pass — never overwrite existing docs:
 - **Traceability**: every header links to a `docs/` reference; every doc links back to the index.
 - **Never destroy**: merge or append; never delete user content.
 - **No fabrication**: unknowns become `> TODO:` markers.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

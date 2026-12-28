@@ -24,3 +24,6 @@ Initial public release.
 - `scripts/install.ps1`, `scripts/install.sh`
 - Docs: README, INSTALL (full per-tool matrix), CONTRIBUTING, AGENTS
 - CI: SKILL.md frontmatter validation workflow
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

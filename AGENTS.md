@@ -20,3 +20,6 @@ Public source repo for the `project-init` agent skill. Work here if you're impro
 ## Verify
 
 `python -c "import yaml,pathlib; ..."` or just run the workflow logic locally; then install to `~/.agents/skills/` and invoke `/project-init` on a scratch dir.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

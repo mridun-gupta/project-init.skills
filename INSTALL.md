@@ -82,3 +82,6 @@ Frontmatter is deliberately spec-minimal (`name`, `description`, `argument-hint`
 ## Uninstall
 
 Delete the `project-init/` folder from each install location.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
