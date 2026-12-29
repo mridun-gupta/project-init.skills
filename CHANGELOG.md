@@ -10,6 +10,7 @@ Safety fixes.
 - Commits stage only the files the skill wrote, after confirmation; `git add -A` removed
 - `CLAUDE.md` / `GEMINI.md` import `AGENTS.md` with `@AGENTS.md` instead of a prose pointer that did not load it
 - `agents/openai.yaml` follows the Codex schema
+- Template and licence files in the skill end in `.txt`, so the package can be uploaded as text
 - `install.ps1` works without `APPDATA`; `install.sh` works with bash 3.2
 
 ## [1.0.0] - 2026-11-14

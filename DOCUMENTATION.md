@@ -87,7 +87,7 @@ Any agent loading `SKILL.md` per the Agent Skills standard: Claude Code, Codex C
 | `templates/` | Files copied into generated projects (`{{TOKEN}}` placeholders) |
 | `references/` | conventions.md (full spec), headers.md (per-language templates) |
 | `agents/openai.yaml` | Codex/ChatGPT invocation metadata |
-| `LICENSE` | MIT |
+| `LICENSE.txt` | MIT |
 
 ## 9. FAQ
 

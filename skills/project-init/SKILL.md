@@ -40,7 +40,7 @@ Then list every file you plan to write, marked **create** or **merge** (check wh
 
 - If `.git/` is absent: `git init -b main` (older git: `git init` then `git checkout -b main`).
 - If `.git/` exists: leave history untouched.
-- Write `.gitignore` from `templates/GITIGNORE`; if one exists, merge missing entries — never replace.
+- Write `.gitignore` from `templates/GITIGNORE.txt`; if one exists, merge missing entries — never replace.
 
 ### Step 2 — Resolve tokens
 
@@ -80,7 +80,7 @@ Copy `templates/AGENTS.md` to the project root — merge if one exists (append t
 
 ### Step 7 — Finish
 
-- Create `README.md` (from `templates/README.md`) and `LICENSE`, **only if the file does not already exist** (if the user opted in — copy `templates/LICENSE` for MIT, substituting `{{YEAR}}` + `{{AUTHOR}}`; if they chose another license, write its standard text instead).
+- Create `README.md` (from `templates/README.md`) and `LICENSE`, **only if the file does not already exist** (if the user opted in — copy `templates/LICENSE.txt` for MIT, substituting `{{YEAR}}` + `{{AUTHOR}}`; if they chose another license, write its standard text instead).
 - **lite**: report what is skeletal and tell the user to run `/project-init upgrade` when ready.
 - Append the final EXECUTED.md entry (before any commit, so it is included).
 - If commits were approved, follow **Committing** below.

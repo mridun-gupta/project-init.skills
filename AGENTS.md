@@ -4,7 +4,7 @@ Public source repo for the `project-init` agent skill. Work here if you're impro
 
 ## Repo map
 
-- `skills/project-init/` — the skill (SKILL.md, templates/, references/, agents/, LICENSE)
+- `skills/project-init/` — the skill (SKILL.md, templates/, references/, agents/, LICENSE.txt)
 - `.claude-plugin/` — Claude Code plugin + marketplace manifests
 - `gemini-extension.json` — Gemini CLI extension manifest
 - `scripts/` — install.ps1 / install.sh

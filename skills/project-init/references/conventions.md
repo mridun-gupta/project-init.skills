@@ -11,7 +11,7 @@ Everything `project-init` generates follows these rules. When retrofitting (upgr
 ├── EXECUTED.md       # append-only action/decision log (from templates/EXECUTED.md)
 ├── AGENTS.md         # standing conventions (from templates/AGENTS.md)
 ├── README.md         # project overview (from templates/README.md)
-├── .gitignore        # from templates/GITIGNORE
+├── .gitignore        # from templates/GITIGNORE.txt
 ├── LICENSE           # if user opted in (MIT default)
 └── docs/             # knowledge base — four audience tracks + index
     ├── README.md
