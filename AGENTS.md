@@ -4,7 +4,7 @@ Public source repo for the `project-init` agent skill. Work here if you're impro
 
 ## Repo map
 
-- `skills/project-init/` — the skill (SKILL.md, templates/, references/, agents/, LICENSE)
+- `skills/project-init/` — the skill (SKILL.md, templates/, references/, agents/, LICENSE.txt)
 - `.claude-plugin/` — Claude Code plugin + marketplace manifests
 - `gemini-extension.json` — Gemini CLI extension manifest
 - `scripts/` — install.ps1 / install.sh
@@ -20,3 +20,6 @@ Public source repo for the `project-init` agent skill. Work here if you're impro
 ## Verify
 
 `python -c "import yaml,pathlib; ..."` or just run the workflow logic locally; then install to `~/.agents/skills/` and invoke `/project-init` on a scratch dir.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

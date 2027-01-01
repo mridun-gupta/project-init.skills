@@ -5,7 +5,7 @@
 - `skills/project-init/` — the skill. `SKILL.md` is the prompt; `templates/` are copied into generated projects; `references/` is the on-demand spec.
 - `.claude-plugin/`, `gemini-extension.json` — ecosystem manifests.
 - `scripts/` — installers.
-- `INSTALL.md`, `PUBLISHING.md` — install matrix + submission checklist.
+- `INSTALL.md` — install matrix.
 
 ## Rules
 
@@ -20,3 +20,6 @@
 1. `./scripts/install.sh` (or `install.ps1`) into `~/.agents/skills/`.
 2. Invoke `/project-init` on a scratch folder in your tool of choice.
 3. Check generated docs have no raw `{{` tokens left.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

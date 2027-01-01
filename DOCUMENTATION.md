@@ -41,7 +41,7 @@ my-project/
 ├── TRD.md            # technical design; sections link to living docs
 ├── EXECUTED.md       # append-only action/decision log w/ ISO timestamps + actor
 ├── AGENTS.md         # standing conventions for all contributors & agents
-├── CLAUDE.md / GEMINI.md   # one-line pointers to AGENTS.md
+├── CLAUDE.md / GEMINI.md   # one-line @AGENTS.md imports
 ├── README.md  .gitignore  LICENSE (MIT)
 └── docs/
     ├── README.md     # knowledge-base index
@@ -87,7 +87,7 @@ Any agent loading `SKILL.md` per the Agent Skills standard: Claude Code, Codex C
 | `templates/` | Files copied into generated projects (`{{TOKEN}}` placeholders) |
 | `references/` | conventions.md (full spec), headers.md (per-language templates) |
 | `agents/openai.yaml` | Codex/ChatGPT invocation metadata |
-| `LICENSE` | MIT |
+| `LICENSE.txt` | MIT |
 
 ## 9. FAQ
 
@@ -95,3 +95,6 @@ Any agent loading `SKILL.md` per the Agent Skills standard: Claude Code, Codex C
 **Can I run it later?** Yes — start with `lite`, then `/project-init upgrade` any time.
 **Does it commit?** Only if you opt in during the setup questions.
 **Repo renamed?** Update `github.com/mridun-gupta/project-init.skills` in README/INSTALL/manifests.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*

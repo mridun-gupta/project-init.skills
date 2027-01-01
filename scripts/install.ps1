@@ -25,6 +25,8 @@ $src = (Resolve-Path $Source).Path
 if (-not (Test-Path (Join-Path $src 'SKILL.md'))) { throw "No SKILL.md under $src" }
 
 $HOME_ = $HOME
+# APPDATA only exists on Windows
+$devinDir = if ($env:APPDATA) { Join-Path $env:APPDATA 'devin\skills' } else { Join-Path $HOME_ '.config\devin\skills' }
 $targets = [ordered]@{
   'agents'     = Join-Path $HOME_ '.agents\skills'                                    # Devin, Cursor, Codex, Copilot, Gemini CLI, Zed, Cline
   'claude'     = Join-Path $HOME_ '.claude\skills'                                    # Claude Code
@@ -35,7 +37,7 @@ $targets = [ordered]@{
   'gemini'     = Join-Path $HOME_ '.gemini\skills'                                    # Gemini CLI
   'windsurf'   = Join-Path $HOME_ '.codeium\windsurf\skills'                          # Windsurf (channel: windsurf)
   'kiro'       = Join-Path $HOME_ '.kiro\skills'                                      # Kiro
-  'devin'      = Join-Path $env:APPDATA 'devin\skills'                                # Devin CLI native (Windows)
+  'devin'      = $devinDir                                                            # Devin CLI native (%APPDATA% on Windows)
   'amp'        = Join-Path $HOME_ '.config\agents\skills'                             # Amp
   'opencode'   = Join-Path $HOME_ '.config\opencode\skills'                           # OpenCode
   'roo'        = Join-Path $HOME_ '.roo\skills'                                       # Roo Code

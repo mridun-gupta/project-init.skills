@@ -34,7 +34,8 @@ Rules:
 - `Last-Updated` is ISO 8601 **with timezone offset**; **bump it on every edit**.
 - `Author` is the original author; significant rework may add `Contributors:`.
 - Files that cannot hold comments (JSON, lockfiles, binaries, generated output) get **no** header — document them in the folder's `README.md` instead.
-- Markdown/YAML files carry the same fields in YAML frontmatter instead of a comment.
+- Markdown files carry the same fields in YAML frontmatter instead of a comment.
+- YAML files use `#` comments; never add a `---` block to them.
 
 ## Folder convention
 

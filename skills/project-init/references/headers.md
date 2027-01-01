@@ -2,7 +2,9 @@
 
 Substitute: `{{PURPOSE}}` (one line), `{{DOC_REF}}` (e.g. `docs/technical/api.md#auth`), `{{AUTHOR}}`, `{{ISO_DATE}}`.
 
-Header goes **after** shebang/`<?php`/encoding-pragma lines, **before** everything else.
+Header goes **after** any line that must stay first (shebang, `<?php`, `<?xml ...?>`, `<!DOCTYPE>`, CSS `@charset`, encoding pragmas) and **before** everything else.
+
+Never add a header if the file already has one; update it in place.
 
 ## Block comment `/** */` — JS, TS, JSX, TSX, Java, C, C++, C#, Go, Rust, Swift, Kotlin, Scala, PHP, CSS, SCSS, Groovy, Objective-C, Dart
 
@@ -100,7 +102,11 @@ REM Last-Updated: {{ISO_DATE}}
 ' Last-Updated: {{ISO_DATE}}
 ```
 
-## Markdown & YAML frontmatter variant — *.md, *.markdown, *.yaml, *.yml
+## Markdown frontmatter variant — *.md, *.markdown only
+
+If the file already starts with a `---` block, add the missing keys to that block; never add a second one.
+
+**Never** put a `---` block on a `.yaml` / `.yml` file: it becomes a second YAML document and breaks workflows, Compose files and most loaders. Use the `#` comment form for YAML.
 
 ```yaml
 ---
@@ -115,3 +121,6 @@ kb: docs/README.md
 ## Files that get NO header
 
 `*.json` (strict), `*.lock`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml` (comments tolerated but regenerated — skip), `poetry.lock`, `Cargo.lock`, `composer.lock`, `Gemfile.lock`, `go.sum`, `*.min.*`, `*.map`, binaries, images, fonts, vendored/`third_party/` code, files marked `DO NOT EDIT` / `Code generated`. Document these in the folder's `README.md` contents table instead.
+
+---
+*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
