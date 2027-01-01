@@ -1,6 +1,6 @@
 # project-init — Documentation
 
-> Universal Agent Skill: initializes or upgrades a software project to a documentation standard — `git init`, `PRD.md`/`TRD.md`/`EXECUTED.md`, a four-audience `docs/` knowledge base, `AGENTS.md` conventions, and ISO-8601 timestamped header comments on every source file.
+> Universal Agent Skill: initializes or upgrades a software project to a documentation standard — `git init`, `PRD.md`/`TRD.md`/`EXECUTED.md`, a four-audience `docs/` knowledge base, `AGENTS.md` conventions, and author/ISO-8601 last-updated lines on docs, with optional header comments on source files.
 
 - **Repo:** https://github.com/mridun-gupta/project-init.skills
 - **Latest release:** https://github.com/mridun-gupta/project-init.skills/releases/latest
@@ -51,7 +51,7 @@ my-project/
     └── non-technical/# business/product framing for stakeholders
 ```
 
-**Full mode** additionally adds a `README.md` to every folder and a header comment to every source file:
+**Full mode** additionally adds a `README.md` to every folder. Header comments on source files are opt-in:
 
 ```ts
 /**
@@ -97,4 +97,4 @@ Any agent loading `SKILL.md` per the Agent Skills standard: Claude Code, Codex C
 **Repo renamed?** Update `github.com/mridun-gupta/project-init.skills` in README/INSTALL/manifests.
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*

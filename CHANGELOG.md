@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.0] - unreleased
+
+### Changed
+- Header comments in source code are now opt-in (default off); documentation always carries author and last-updated lines
+
 ## [1.1.0] - unreleased
 
 Safety fixes.
@@ -27,4 +32,4 @@ Initial public release.
 - CI: SKILL.md frontmatter validation workflow
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*

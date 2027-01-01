@@ -23,7 +23,7 @@ Everything `project-init` generates follows these rules. When retrofitting (upgr
 
 ## 2. File header spec
 
-Every source file that supports comments starts with:
+**Source-code headers are opt-in** (default off). Documentation files always carry author and last-updated. When code headers are on, every source file that supports comments starts with:
 
 ```
 <one-line purpose>
@@ -91,7 +91,7 @@ Actor format: `Devin CLI / SWE-2`, `Claude Code / Opus 4.5`, `Codex / GPT-5`, `h
 
 Any change to code must, in the same commit/change-set:
 
-1. Bump `Last-Updated` in touched file headers.
+1. Bump `Last-Updated` in touched docs, and in file headers where they exist.
 2. Update `docs/` pages covering the changed topic — `technical/` and `ai/` always; `layman/`/`non-technical/` when user-visible behavior changed.
 3. Update folder `README.md` contents tables if files moved/added/removed.
 4. Append one `EXECUTED.md` row.
@@ -104,4 +104,4 @@ Any change to code must, in the same commit/change-set:
 - Doc exists with content → keep; add missing sections only.
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*

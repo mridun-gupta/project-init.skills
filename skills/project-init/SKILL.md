@@ -1,6 +1,6 @@
 ---
 name: project-init
-description: Initialize or upgrade a software project to a universal documentation standard. Runs git init, generates PRD.md / TRD.md / EXECUTED.md at the root, builds a four-audience docs/ knowledge base (ai, technical, layman, non-technical), writes an AGENTS.md conventions file, and in full mode documents every folder and file with header comments carrying doc references, ISO-8601 timestamps, and author. Use when creating, initializing, or scaffolding a new project or repository, or when asked to document an existing codebase to this standard.
+description: Initialize or upgrade a software project to a universal documentation standard. Runs git init, generates PRD.md / TRD.md / EXECUTED.md at the root, builds a four-audience docs/ knowledge base (ai, technical, layman, non-technical), writes an AGENTS.md conventions file, puts author and ISO-8601 last-updated lines on documentation, and in full mode adds folder READMEs; header comments in source code files are opt-in. Use when creating, initializing, or scaffolding a new project or repository, or when asked to document an existing codebase to this standard.
 argument-hint: [init|upgrade|full|lite]
 license: MIT
 ---
@@ -32,7 +32,7 @@ Before creating anything, ask and confirm. Propose defaults; skip anything the u
 1. **Project name** and **one-line purpose** (infer from folder name / conversation).
 2. **Mode**: full documentation now, or lite now + upgrade later.
 3. **Author name**: propose `git config user.name`; if unset, OS username; ask only if both fail.
-4. **Extras**: README.md (default yes), LICENSE (default MIT — ask which), a git commit at the end (default yes; the file list is confirmed again before committing).
+4. **Extras**: README.md (default yes), LICENSE (default MIT — ask which), a git commit at the end (default yes; the file list is confirmed again before committing), and header comments in source code files (full mode only, **default no**: git already records author and date, and hand-kept dates go stale).
 
 Then list every file you plan to write, marked **create** or **merge** (check which already exist), and wait for the user's OK. Before writing, note the output of `git status --porcelain` if the repo already exists.
 
@@ -51,6 +51,7 @@ Then list every file you plan to write, marked **create** or **merge** (check wh
 - `{{DATE}}` — `YYYY-MM-DD`; `{{YEAR}}` — `YYYY`
 - `{{AGENT_TOOL}}` — your tool + model, e.g. "Devin CLI / SWE-2", "Claude Code / Opus", "Cursor / GPT-5"
 - `{{MODE}}` — `full` or `lite`
+- `{{CODE_HEADERS}}` — `on` if the user opted in to source-file headers, otherwise `off`
 
 ### Step 3 — Root documents
 
@@ -75,7 +76,8 @@ Copy `templates/AGENTS.md` to the project root — merge if one exists (append t
 ### Step 6 — Document the tree (full mode only — skip in lite)
 
 - Every existing folder: a `README.md` per `references/conventions.md` (folder README format).
-- Every existing source file: prepend a header comment per `references/headers.md` — pick the comment syntax by file extension. **Skip** binaries, generated files, and formats that cannot hold comments (JSON, lockfiles) — the folder README covers them.
+- **Only if the user opted in to code headers:** prepend to every existing source file a header comment per `references/headers.md` — pick the comment syntax by file extension. **Skip** binaries, generated files, and formats that cannot hold comments (JSON, lockfiles) — the folder README covers them.
+- Code headers off: add none. A file that **already** has an author / last-updated header keeps it; update those fields when you edit the file.
 - Large repo? Work folder-by-folder and ask the user to scope (e.g. start with `src/`).
 
 ### Step 7 — Finish
@@ -93,7 +95,8 @@ Idempotent pass — never overwrite existing docs:
 - Missing root docs → create from templates (record "retroactive init" in EXECUTED.md).
 - Missing `docs/` tracks → create; existing → keep content, ensure `docs/README.md` links them.
 - Missing `AGENTS.md` → create; present → merge the conventions section if absent.
-- Files/folders lacking headers/READMEs → add per `references/`.
+- Folders lacking READMEs → add per `references/`. Source files get headers only if the user opted in.
+- Documentation files without an author and last-updated line → add one (frontmatter if present, otherwise a footer `*Last-Updated: <ISO> · Author: <name>*`), without changing other content.
 - Append an EXECUTED.md entry; offer a commit (see **Committing**).
 
 ## Committing
@@ -108,9 +111,10 @@ Idempotent pass — never overwrite existing docs:
 ## Standing rules
 
 - **Timestamps**: ISO 8601 with offset, always. Bump `Last-Updated` on every file/doc edit.
-- **Traceability**: every header links to a `docs/` reference; every doc links back to the index.
+- **Documentation**: every doc carries the author and last-updated date and time, in one consistent format.
+- **Traceability**: every header (where used) links to a `docs/` reference; every doc links back to the index.
 - **Never destroy**: merge or append; never delete user content.
 - **No fabrication**: unknowns become `> TODO:` markers.
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*

@@ -8,8 +8,8 @@
     {
       "name": "project-init",
       "source": "./",
-      "description": "Bootstrap any project to a universal documentation standard: git init, PRD/TRD/EXECUTED, four-audience docs/ KB, AGENTS.md conventions, ISO-timestamped file headers.",
-      "version": "1.1.0",
+      "description": "Bootstrap any project to a universal documentation standard: git init, PRD/TRD/EXECUTED, four-audience docs/ KB, AGENTS.md conventions, optional ISO-timestamped file headers.",
+      "version": "1.2.0",
       "license": "MIT",
       "keywords": ["scaffolding", "documentation", "conventions", "knowledge-base"]
     }
