@@ -19,7 +19,8 @@ Standing rules for **any** AI agent or human contributor working in this reposit
 
 ## File header convention
 
-Every source file starts with a header comment (syntax depends on the language):
+Source-code headers for this project are **{{CODE_HEADERS}}**. When on, every source file starts with the header below. When off, add none, but keep any existing header up to date. Documentation files always carry author and last-updated.
+
 
 ```
 <one-line purpose>

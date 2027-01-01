@@ -1,5 +1,7 @@
 # Header templates per language
 
+Source-code headers are **opt-in**. Use these only if the user turned them on, or to update a header a file already has.
+
 Substitute: `{{PURPOSE}}` (one line), `{{DOC_REF}}` (e.g. `docs/technical/api.md#auth`), `{{AUTHOR}}`, `{{ISO_DATE}}`.
 
 Header goes **after** any line that must stay first (shebang, `<?php`, `<?xml ...?>`, `<!DOCTYPE>`, CSS `@charset`, encoding pragmas) and **before** everything else.
@@ -123,4 +125,4 @@ kb: docs/README.md
 `*.json` (strict), `*.lock`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml` (comments tolerated but regenerated — skip), `poetry.lock`, `Cargo.lock`, `composer.lock`, `Gemfile.lock`, `go.sum`, `*.min.*`, `*.map`, binaries, images, fonts, vendored/`third_party/` code, files marked `DO NOT EDIT` / `Code generated`. Document these in the folder's `README.md` contents table instead.
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*

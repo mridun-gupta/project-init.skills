@@ -3,14 +3,14 @@
 > A universal Agent Skill — one `SKILL.md` package that works across IDEs, AI coding apps, and model backends.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](CHANGELOG.md)
 [![Agent Skills](https://img.shields.io/badge/spec-Agent%20Skills-green)](https://agentskills.io)
 
 When a new project is created, the agent will:
 
 1. **`git init`** (branch `main`) + baseline `.gitignore`
 2. **Draft `PRD.md`, `TRD.md`, `EXECUTED.md`** at the project root
-3. **Build a `docs/` knowledge base** in four tracks — `ai/`, `technical/`, `layman/`, `non-technical/` — plus an `AGENTS.md` conventions file so every *future* agent session keeps docs, folder READMEs, and file-header comments (doc refs, ISO-8601 timestamps, author) in sync
+3. **Build a `docs/` knowledge base** in four tracks — `ai/`, `technical/`, `layman/`, `non-technical/` — plus an `AGENTS.md` conventions file so every *future* agent session keeps docs, folder READMEs and author/last-updated lines in sync (header comments in source code are opt-in)
 
 ## Install
 
@@ -59,7 +59,7 @@ my-project/
 └── docs/
     ├── README.md                      # KB index
     ├── ai/  technical/  layman/  non-technical/
-└── <every folder>/README.md + ISO-stamped header comments on every source file
+└── <every folder>/README.md + optional header comments on source files
 ```
 
 ```ts
@@ -92,4 +92,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Releases are git tags (`v1.0.0`); versio
 [MIT](LICENSE) © mridun-gupta
 
 ---
-*Last-Updated: 2026-12-28T23:12:05+05:30 · Author: Mridun Gupta*
+*Last-Updated: 2027-01-01T14:35:23+05:30 · Author: Mridun Gupta*
